@@ -1,6 +1,6 @@
 # Lt. Troomba: Civil Engineering Duty
 
-A fictional satirical, four-level HTML5 arcade game. Contains strong language and crude humor.
+A fictional satirical, four-level HTML5 arcade game. Contains strong language and crude humor. Some may find this offensive. Don't be one of those weak people.
 
 ## Play locally
 Open index.html in a modern browser. No server, build step or packages are necessary.
